@@ -19,14 +19,14 @@ MAX_HISTORY = 20
 # ==================== RSS 新聞來源 ====================
 RSS_SOURCES = {
     "🌍 BBC 中文": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml",
-    "🌏 路透社": "https://feeds.reuters.com/reuters/topNews",
+    "📈 CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
     "🇺🇸 CNN": "http://rss.cnn.com/rss/edition.rss",
-    "💻 TechCrunch": "https://techcrunch.com/feed/",
+    "💹 MarketWatch": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
     "📱 The Verge": "https://www.theverge.com/rss/index.xml",
-    "🤖 AI News": "https://www.artificialintelligence-news.com/feed/",
+    "🤖 MIT Technology Review": "https://www.technologyreview.com/feed/",
     "🔬 Ars Technica": "https://feeds.arstechnica.com/arstechnica/technology-lab",
     "💡 Wired": "https://www.wired.com/feed/rss",
-    "🏢 TechCrunch AI": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "🏦 華爾街日報市場": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
     "📰 紐約時報科技": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
 }
 
